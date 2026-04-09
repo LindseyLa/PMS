@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="550.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.pms.EditEmployee">
+
+    <children>
+        <Label text="Edit Employee"
+               layoutX="120.0"
+               layoutY="20.0"
+               style="-fx-font-size: 20px;" />
+
+        <!-- Search Section -->
+        <TextField fx:id="idField" promptText="Enter Employee ID"
+                   layoutX="100.0" layoutY="70.0" prefWidth="140"/>
+
+        <Button text="Load"
+                layoutX="250.0" layoutY="70.0"
+                onAction="#handleLoad"/>
+
+        <!-- Editable Fields -->
+        <TextField fx:id="nameField" promptText="Name"
+                   layoutX="100.0" layoutY="120.0" prefWidth="200"/>
+
+        <TextField fx:id="emailField" promptText="Email"
+                   layoutX="100.0" layoutY="160.0" prefWidth="200"/>
+
+        <PasswordField fx:id="passwordField" promptText="Password"
+                       layoutX="100.0" layoutY="200.0" prefWidth="200"/>
+
+        <TextField fx:id="taxIdField" promptText="Tax ID"
+                   layoutX="100.0" layoutY="240.0" prefWidth="200"/>
+
+        <TextField fx:id="bankField" promptText="Bank Account"
+                   layoutX="100.0" layoutY="280.0" prefWidth="200"/>
+
+        <TextField fx:id="salaryField" promptText="Salary"
+                   layoutX="100.0" layoutY="320.0" prefWidth="200"/>
+
+        <Button text="Update Employee"
+                layoutX="120.0"
+                layoutY="380.0"
+                prefWidth="160.0"
+                onAction="#handleUpdate"/>
+    </children>
+</AnchorPane>

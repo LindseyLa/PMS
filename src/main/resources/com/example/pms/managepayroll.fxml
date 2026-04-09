@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="550.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.pms.ManagePayroll">
+
+    <children>
+        <Label text="Manage Payroll"
+               layoutX="120.0"
+               layoutY="20.0"
+               style="-fx-font-size: 20px;" />
+
+        <TextField fx:id="employeeIdField" promptText="Employee ID"
+                   layoutX="100.0" layoutY="80.0" prefWidth="200"/>
+
+        <Button text="Load Salary"
+                layoutX="130.0" layoutY="120.0"
+                onAction="#handleLoadSalary"/>
+
+        <TextField fx:id="salaryField" promptText="Basic Salary"
+                   layoutX="100.0" layoutY="170.0" prefWidth="200"
+                   editable="false"/>
+
+        <!--<TextField fx:id="allowanceField" promptText="Allowances"
+                   layoutX="100.0" layoutY="210.0" prefWidth="200"/>-->
+
+        <TextField fx:id="deductionField" promptText="Deductions"
+                   layoutX="100.0" layoutY="250.0" prefWidth="200"/>
+
+        <TextField fx:id="netSalaryField" promptText="Net Salary"
+                   layoutX="100.0" layoutY="290.0" prefWidth="200"
+                   editable="false"/>
+
+        <Button text="Calculate"
+                layoutX="130.0" layoutY="330.0"
+                onAction="#handleCalculate"/>
+
+        <Button text="Save Payroll"
+                layoutX="120.0" layoutY="380.0"
+                prefWidth="160.0"
+                onAction="#handleSave"/>
+    </children>
+</AnchorPane>

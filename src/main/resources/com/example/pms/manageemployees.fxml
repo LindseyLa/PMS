@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="400.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.pms.ManageEmployees">
+
+    <children>
+        <Label text="Manage Employees"
+               layoutX="90.0"
+               layoutY="30.0"
+               style="-fx-font-size: 20px;" />
+
+        <Button text="Add Employee"
+                layoutX="100.0"
+                layoutY="150.0"
+                prefWidth="200.0"
+                onAction="#handleAdd"/>
+
+        <Button text="Edit Employee"
+                layoutX="100.0"
+                layoutY="200.0"
+                prefWidth="200.0"
+                onAction="#handleEdit"/>
+
+        <Button text="Delete Employee"
+                layoutX="100.0"
+                layoutY="250.0"
+                prefWidth="200.0"
+                onAction="#handleDelete"/>
+    </children>
+</AnchorPane>

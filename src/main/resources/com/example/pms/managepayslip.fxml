@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="600.0"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.pms.ManagePayslip">
+
+    <children>
+        <Label text="Payslip Generator"
+               layoutX="260.0"
+               layoutY="20.0"
+               style="-fx-font-size: 20px;" />
+
+        <TableView fx:id="tableView"
+                   layoutX="20.0"
+                   layoutY="70.0"
+                   prefWidth="660.0"
+                   prefHeight="350.0">
+
+            <columns>
+                <TableColumn fx:id="colId" text="Payroll ID" prefWidth="90"/>
+                <TableColumn fx:id="colEmpId" text="Employee ID" prefWidth="90"/>
+                <TableColumn fx:id="colSalary" text="Basic Salary" prefWidth="100"/>
+                <!--<TableColumn fx:id="colAllowance" text="Allowance" prefWidth="100"/>-->
+                <TableColumn fx:id="colDeduction" text="Deduction" prefWidth="100"/>
+                <TableColumn fx:id="colNet" text="Net Salary" prefWidth="100"/>
+                <TableColumn fx:id="colDate" text="Pay Date" prefWidth="100"/>
+            </columns>
+        </TableView>
+
+        <Button text="Load Payslips"
+                layoutX="280.0"
+                layoutY="440.0"
+                onAction="#handleLoad"/>
+    </children>
+</AnchorPane>

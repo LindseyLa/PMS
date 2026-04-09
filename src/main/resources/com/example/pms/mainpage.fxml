@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pms.MainPage">
+
+    <children>
+
+        <Label layoutX="50.0" layoutY="50" prefHeight="30.0" prefWidth="444.0" style="-fx-font-size: 20px;" text="Welcome to the Payroll Management System!">
+            <font>
+                <Font name="Comic Sans MS Bold Italic" size="14.0" />
+            </font></Label>
+
+        <Button layoutX="160.0" layoutY="149.0" onAction="#handleAdminClick" prefWidth="200" text="Administrator" />
+
+        <Button layoutX="160.0" layoutY="200.0" onAction="#handleEmployeeClick" prefWidth="200" text="Employee" />
+
+    </children>
+</AnchorPane>

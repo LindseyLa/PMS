@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="400.0" xmlns="http://javafx.com/javafx/11.0.14-internal" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pms.AdminLogin0">
+
+    <children>
+        <Label layoutX="120" layoutY="30" text="Admin Login">
+         <font>
+            <Font name="Comic Sans MS" size="23.0" />
+         </font></Label>
+
+        <Label layoutX="50" layoutY="100" text="UserID:">
+         <font>
+            <Font name="Comic Sans MS Bold Italic" size="14.0" />
+         </font></Label>
+        <TextField fx:id="userIDField" layoutX="150" layoutY="100" />
+
+        <Label layoutX="50" layoutY="150" text="Password:">
+         <font>
+            <Font name="Comic Sans MS Bold Italic" size="14.0" />
+         </font></Label>
+        <PasswordField fx:id="userPasswordField" layoutX="150" layoutY="150" />
+
+        <Button fx:id="loginButton" layoutX="150" layoutY="200" onAction="#handleLogin" text="Login" />
+
+        <Label fx:id="messageLabel" layoutX="120" layoutY="250" />
+
+    </children>
+</AnchorPane>

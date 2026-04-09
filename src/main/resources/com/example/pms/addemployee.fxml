@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane prefHeight="500.0" prefWidth="400.0"
+            xmlns="http://javafx.com/javafx/8"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.example.pms.AddEmployee">
+
+    <children>
+        <Label text="Add Employee"
+               layoutX="120.0"
+               layoutY="20.0"
+               style="-fx-font-size: 20px;" />
+
+        <TextField fx:id="nameField" promptText="Name"
+                   layoutX="100.0" layoutY="80.0" prefWidth="200"/>
+
+        <TextField fx:id="emailField" promptText="Email"
+                   layoutX="100.0" layoutY="120.0" prefWidth="200"/>
+
+        <PasswordField fx:id="passwordField" promptText="Password"
+                       layoutX="100.0" layoutY="160.0" prefWidth="200"/>
+
+        <TextField fx:id="taxIdField" promptText="Tax ID"
+                   layoutX="100.0" layoutY="200.0" prefWidth="200"/>
+
+        <TextField fx:id="bankField" promptText="Bank Account"
+                   layoutX="100.0" layoutY="240.0" prefWidth="200"/>
+
+        <TextField fx:id="salaryField" promptText="Salary"
+                   layoutX="100.0" layoutY="280.0" prefWidth="200"/>
+
+        <Button text="Add Employee"
+                layoutX="130.0"
+                layoutY="340.0"
+                prefWidth="140.0"
+                onAction="#handleAddEmployee"/>
+    </children>
+</AnchorPane>
